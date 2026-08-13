@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+header {
+    width: 100%;
+    height: 67px;
+
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    align-items: center;
+
+    background-color: #93A7B5;
+
+    position: relative;
+    z-index: 10;
+}
+
+header div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header a {
+    color: #000;
+    text-decoration: none;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    position: relative;
+}
+
+header a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 100%;
+    height: 1px;
+
+    background-color: #000;
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition: 0.3s ease;
+}
+
+header a:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+#Caveira {
+    position: relative;
+
+    width: 100%;
+    height: calc(100vh - 67px);
+    min-height: 600px;
+
+    background-image: url("imagens/caveira.png");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.conteudo-hero {
+    position: absolute;
+
+    top: 12%;
+    left: 5%;
+
+    width: 420px;
+
+    font-family: Arial, sans-serif;
+}
+
+.subtitulo {
+    margin-bottom: 10px;
+
+    font-size: 13px;
+
+    color: #7c263d;
+}
+
+.conteudo-hero h1 {
+    margin-bottom: 15px;
+
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.05;
+    font-weight: 500;
+
+    color: #111;
+}
+
+.descricao {
+    width: 360px;
+
+    margin-bottom: 22px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    color: #222;
+}
+
+
+/* =========================
+   BOTÕES
+========================= */
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes button {
+    border: none;
+
+    background-color: #7c263d;
+
+    padding: 9px 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botoes button:hover {
+    transform: translateY(-2px);
+}
+
+.botoes button a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 12px;
+}
+
+.botoes .botao-secundario {
+    background-color: transparent;
+
+    border: 1px solid #7c263d;
+}
+
+.botoes .botao-secundario a {
+    color: #7c263d;
+}

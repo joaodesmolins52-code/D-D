@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+}
+
+header {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    background-color: #93A7B5;
+    text-decoration: none;
+    height: 50px;
+    text-align: center;
+    padding-top: 25px;
+    
+}
+
+
+
+header a 
+{
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    color: black;
+}
+
+header a::after 
+{
+    content: "";
+    position: absolute;
+    height: 2px;
+    background-color: black;
+    width: 100%;
+    transform: scale(0);
+    top: 105%;
+    transition: 0.5s;
+    left: 0;
+}
+
+header a:hover::after 
+{
+    transform: scale(1);
+}
+
+#campo-dragao {
+    height: 130vh;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 100%;
+    background-image: url(imagens/27i6xhyyrnwe1.jpeg);
+    background-size: cover;
+    box-shadow: inset -0px -10px 10px rgba(255, 255, 255, 0.438);
+}
+
+#Apresentação {
+   
+    background-color: #DEF2F6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.videos
+{
+    padding-top: 150px;
+    padding-bottom: 120px;
+}
+
+#Apresentação div p {
+    width: 300px;
+    padding-left: 50px;
+
+    font-size: 20px;
+}
+
+#Video1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100px;
+    width: 40%;
+}
+
+#Video2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100px;
+    width: 40%;
+}
+
+#Video3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100px;
+    width: 40%;
+}

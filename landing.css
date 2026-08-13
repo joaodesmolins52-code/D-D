@@ -1,0 +1,486 @@
+* {
+    margin: 0;
+    text-decoration: none;
+}
+
+header {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    background-color: #93A7B5;
+    text-decoration: none;
+    height: 50px;
+    text-align: center;
+    padding-top: 25px;
+    z-index: 1;
+    position: relative;
+}
+
+a 
+{
+    color: rgb(255, 255, 255);
+}
+
+a :hover
+{
+    color: rgb(133, 92, 92);
+}
+
+
+header a {
+    text-decoration: none;
+    text-align: center;
+    position: relative;
+    color: black;
+}
+
+header a::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    background-color: black;
+    width: 100%;
+    transform: scale(0);
+    top: 105%;
+    transition: 0.5s;
+    left: 0;
+}
+
+header a:hover::after {
+    transform: scale(1);
+}
+
+#Caveira {
+    position: relative;
+    width: 100%;
+    height: 1050px;
+    background-image: url("imagens/caveira.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.conteudo-hero {
+    position: absolute;
+    top: 12%;
+    left: 5%;
+    width: 420px;
+    font-family: Arial, sans-serif;
+}
+
+.subtitulo {
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: #7c263d;
+}
+
+.conteudo-hero h1 {
+    margin-bottom: 15px;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.05;
+    font-weight: 500;
+    color: #111;
+}
+
+.descricao {
+    width: 360px;
+    margin-bottom: 22px;
+    font-size: 13px;
+    line-height: 1.5;
+
+    color: #222;
+}
+
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes button  {
+    border: none;
+    background-color: #7c263d;
+    padding: 9px 14px;
+    transition: 0.3s;
+}
+
+.botoes button:hover {
+    transform: translateY(-2px);
+}
+
+.botoes button a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.botoes .botao-secundario {
+    background-color: transparent;
+    border: 1px solid #7c263d;
+}
+
+.botoes .botao-secundario a {
+    color: #7c263d;
+    text-decoration: none;
+}
+
+button a:hover {
+    color: #000000;
+}
+
+#Produtos {
+    width: 100%;
+    min-height: 500px;
+    background-color: #242424;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.titulo-produtos {
+    margin-bottom: 20px;
+}
+
+.titulo-produtos p {
+    color: #a38c58;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.produto {
+    height: 440px;
+    border: 1px solid #756541;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.imagem-produto {
+    width: 100%;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.produto p {
+    color: #e7ddc5;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.produto span {
+    display: block;
+    margin-top: 16px;
+    color: #b89c5d;
+    font-size: 30px;
+}
+
+.produto button {
+    margin-top: 8px;
+    padding: 10px 32px;
+    border: none;
+    background-color: #7c263d;
+    color: white;
+    font-size: 10px;
+}
+
+#Intro {
+    background-color: rgb(219, 202, 171); 
+    width: 100%;
+    min-height: 500px;
+    padding: 60px 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;
+    align-items: center;   
+    text-align: center;  
+    gap: 20px;
+}
+
+#Intro p:first-of-type {
+    color: #7c263d; 
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+    margin: 0;
+}
+
+#Intro h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #111;
+    margin: 0;
+}
+
+#Intro p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #333;
+    max-width: 700px; 
+    line-height: 1.6; 
+    margin: 0;
+}
+
+#Intro button {
+    background-color: #7c263d; 
+    border: none;
+    padding: 12px 28px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+#Intro button:hover {
+    background-color: #9e324f; 
+}
+
+#Intro 
+{
+    background-color: rgb(219 202 171);
+    width: 100%;
+    width: 100%;
+    min-height: 500px;
+    padding: 60px 50px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+#Intro button a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#Intro button :hover {
+    color: #000000;
+}
+#Intro button {
+    background-color: #7c263d;
+    border: none;
+    padding: 12px 28px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+#Dracula {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    background-image: url("imagens/Dracula.png.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end; 
+    padding-right: 10%; 
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.sombra-dracula {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.75));
+    z-index: 1;
+}
+
+.conteudo-dracula {
+    position: relative;
+    z-index: 2;
+    max-width: 450px;
+    text-align: left;
+}
+
+.subtitulo-dracula {
+    color: #b89c5d; 
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.conteudo-dracula h1 {
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.conteudo-dracula button {
+    background-color: #7c263d;
+    border: none;
+    padding: 12px 28px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.conteudo-dracula button:hover {
+    background-color: #9e324f;
+}
+
+.conteudo-dracula button a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.conteudo-dracula button a:hover {
+    color: #000000;
+}
+
+
+footer {
+    background-color: #111111;
+    color: #a0a0a0;
+    padding: 50px 5%;
+    font-family: Georgia, serif;
+    border-top: 1px solid #222222;
+}
+
+.container-footer {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1.8fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.col-footer h3 {
+    color: #b89c5d;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.col-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.col-footer ul li {
+    margin-bottom: 10px;
+}
+
+.col-footer ul li a {
+    color: #888888;
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.col-footer ul li a:hover {
+    color: #b89c5d;
+}
+
+.logo-footer {
+    color: #b89c5d;
+    font-size: 36px;
+    font-family: Georgia, serif;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.logo-col p {
+    font-size: 13px;
+    color: #777777;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 16px;
+}
+
+.redes-sociais a {
+    color: #b89c5d;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.redes-sociais a:hover {
+    color: #ffffff;
+}
+
+.newsletter-col p {
+    font-size: 13px;
+    color: #777777;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.form-newsletter {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-newsletter input {
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    padding: 10px 12px;
+    color: #ffffff;
+    font-size: 13px;
+    border-radius: 0;
+    outline: none;
+}
+
+.form-newsletter input::placeholder {
+    color: #555555;
+}
+
+.form-newsletter button {
+    background-color: #7c263d;
+    color: #ffffff;
+    border: none;
+    padding: 11px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 0;
+}
+
+.form-newsletter button:hover {
+    background-color: #9e324f;
+    color: #000000;
+}

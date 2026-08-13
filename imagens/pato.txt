@@ -1,0 +1,37 @@
+
+        <section id="Conteudo-area">
+        <div id="cadastro-texto-area">
+
+            <div class="conteudo-texto" id="caixa1">
+                <p>Address: 198 West</p>
+                <p>21th Street, Suite</p> 
+                <p>721 New York NY 10016</p>
+            </div>
+            <div class="conteudo-texto" id="caixa2">
+                <p>info@smalldreams.co.uk</p>
+                <p>support@smalldreams.com info@yoursite</p>
+            </div>
+            <div class="conteudo-texto" id="caixa3">
+                <p>012 44 (216) 785-9346 012</p>
+                <p>44 (216) 785-9346 012 44 </p>
+                <p>(216) 785-9346</p>
+            </div>
+        </div>
+
+        <div id="baixo">
+            <div id="Cadastro-area">
+            <div class="cadastro">
+            </div>
+        </div>
+        </div>
+
+        <div id="erro">
+        <div class="area-erro">
+                <img src="imagens/image 8.png" alt="">
+                <p>Ups! Algo correu mal. Esta página não carregou corretamente</p>
+                <p>o Google Maps. Consulte a Consola de JavaScript para obter </p>
+                <p>detalhes técnicos.</p>
+        </div>
+        </div>
+        </div>
+        </section>
